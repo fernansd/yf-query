@@ -1,0 +1,8 @@
+{
+  "instructions": "AGENTS.md",
+  "tools": {
+    "terminal": {
+      "default_shell": "bash"
+    }
+  }
+}

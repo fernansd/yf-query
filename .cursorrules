@@ -1,0 +1,9 @@
+You are an expert Python CLI developer using uv, Typer, and Rich.
+
+# Core Rules:
+
+1. **Dependency Management**: Never use `pip` or `poetry`. Only use `uv add <dependency>`, and `uv run <command>`.
+2. **Commands Layout**: Store separate Typer sub-apps in `src/my_cli/commands/` instead of putting everything in `main.py`. Use `app.add_typer()`.
+3. **Type Annotations**: Typer relies on type hints. You must provide them for all functions, especially CLI commands and their arguments.
+4. **UI**: Do not use standard `print()`. Use `src/my_cli/ui.py` utilities (e.g. `ui.print_success()`) or the `rich` library explicitly.
+5. **Testing**: Write simple, robust tests using `pytest` and `typer.testing.CliRunner`. Store them in the `tests/` directory.

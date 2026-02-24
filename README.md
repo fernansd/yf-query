@@ -56,4 +56,16 @@ uv tool uninstall cli-scaffold
 2. Define a Typer app instance inside it (`app = typer.Typer()`) and add commands.
 3. Hook the new sub-app into `src/my_cli/main.py` using `app.add_typer(database.app, name="db")`.
 
-Enjoy building awesome CLIs!
+## 🤖 AI-Ready Development
+
+This scaffold is built from the ground up to be easily maintained by AI coding agents (like Cursor, OpenCode, Codex, or Antigravity).
+
+It includes context files that instruct your AI assistant on the exact stack and conventions used:
+- **`AGENTS.md`**: The central instruction manual following the emerging Agent Rules specification. Used natively by OpenCode and Codex.
+- **`opencode.json`**: An explicit configuration file for OpenCode.
+- **`.agents/workflows/`**: Pre-defined workflows (like `test.md`) specifically parseable by **Antigravity**.
+- **`.cursorrules`**: Context mappings for AI IDEs like Cursor and Copilot.
+
+When prompting your AI agent, it will automatically consume these files and know to use `uv`, `Typer`, and `Rich` appropriately!
+
+Enjoy building awesome AI-assisted CLIs!
